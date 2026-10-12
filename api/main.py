@@ -27,6 +27,8 @@ from src.persistence import (
 )
 from src.store.knowledge_base import KnowledgeBase
 
+import utils.transport
+import utils.session
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
 
